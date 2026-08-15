@@ -1,0 +1,53 @@
+{
+  "build_id": "LSB941_US_DEMO_B006_VOLUMETRIC_EDM_G1G2_CONTEXT_20260815",
+  "hardware_ready": false,
+  "probe": {
+    "array": "8x8",
+    "elements": 64,
+    "frequency_MHz": 5.0,
+    "pitch_x_mm": 0.6,
+    "pitch_y_mm": 0.6,
+    "element_x_mm": 0.58,
+    "element_y_mm": 0.58
+  },
+  "wave": {
+    "mode": "SHEAR",
+    "steel_velocity_mm_us": 3.23,
+    "nominal_refracted_steel_shear_deg": 45.0
+  },
+  "wedge": {
+    "material": "Rexolite 1422",
+    "status": "PROVISIONAL_WORKING_HYPOTHESIS",
+    "longitudinal_velocity_mm_us": 2.3622,
+    "published_velocity_basis": "93000 in/s",
+    "nominal_rexolite_incident_deg_for_45deg_steel_shear": 31.139886849455607,
+    "sector_rexolite_incident_deg": {
+      "for_steel_shear_40deg": 28.040182833715473,
+      "for_steel_shear_70deg": 43.41096897929889
+    },
+    "snell_pairing_enabled_in_twin": true
+  },
+  "scan": {
+    "theta_min_deg": 40.0,
+    "theta_max_deg": 70.0,
+    "theta_step_deg": 2.0,
+    "skew_min_deg": -10.0,
+    "skew_max_deg": 10.0,
+    "skew_step_deg": 2.0
+  },
+  "inspection_mapping": {
+    "PA1_C1": "PA1 on EXTRADOS -> inspect C1 INTRADOS only",
+    "PA2_C2": "PA2 on INTRADOS -> inspect C2 EXTRADOS only"
+  },
+  "calibration": {
+    "reference": "3 mm target EDM -> 50% FSH per exam",
+    "evaluation_threshold_FSH_percent": 50.0
+  },
+  "delay_laws": "D:\\ARCHIVES_PROJETS\\PROJET_BYTENDT_AI\\01_SCRIPTS\\09_RESULTS_REPORTS\\LSB941_TWIN_V1\\US_DEMONSTRATOR\\BYTE_NDT_LSB941_DELAY_LAWS_STEEL_EQUIV.npz",
+  "missing_before_hardware_export": [
+    "exact physical wedge angle/thickness/profile",
+    "exact array reference in wedge",
+    "physical entry/interface geometry",
+    "vendor/card timing convention"
+  ]
+}

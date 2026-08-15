@@ -1,0 +1,114 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>BYTE NDT — LSB941 — Mode d'emploi / User Guide</title>
+<style>
+body{background:#090b0e;color:#eee;font-family:Arial,sans-serif;margin:24px;line-height:1.45}
+.step,.note{background:#15191f;border:1px solid #3c4652;border-radius:10px;padding:15px;margin:12px 0}
+h1,h2{color:#fff} .n{font-size:24px;color:#72d8ff;font-weight:bold}
+.fr{margin-top:8px} .en{margin-top:8px;color:#c9dce8}
+</style></head><body>
+<h1>BYTE NDT — LSB941 — MODE D'EMPLOI / USER GUIDE</h1>
+
+<div class="note">
+<div class="fr"><b>FR :</b> Flux normal: scan automatique → vue technicien →
+choix EDM → canevas d'analyse → variations scanner/theta/skew → G1/G2 →
+TFM/sizing → export.</div>
+<div class="en"><b>EN:</b> Normal workflow: automatic scan → technician view →
+select EDM → analysis canvas → scanner/theta/skew variations → G1/G2 →
+TFM/sizing → export.</div>
+</div>
+
+<div class="step"><span class="n">1</span> <b>SCAN AUTOMATIQUE / AUTOMATIC SCAN</b>
+<div class="fr"><b>FR :</b> Laisser le scan initial aller au bout. Les lois
+theta/skew sont deja calculees; la loi dominante est affichee station par station
+pendant la construction du 3D Scan.</div>
+<div class="en"><b>EN:</b> Let the initial scan complete. Theta/skew laws are
+already calculated; the dominant law is displayed station by station while the
+3D Scan is built.</div>
+</div>
+
+<div class="step"><span class="n">2</span> <b>VUE TECHNICIEN / TECHNICIAN VIEW</b>
+<div class="fr"><b>FR :</b> Masque le champ coherent pour privilegier la
+geometrie, les detections, le 3D Scan et G1/G2.</div>
+<div class="en"><b>EN:</b> Hides the coherent field and prioritizes component
+geometry, detections, the 3D Scan and G1/G2.</div>
+</div>
+
+<div class="step"><span class="n">3</span> <b>VUE TWIN / TWIN VIEW</b>
+<div class="fr"><b>FR :</b> Restaure le champ coherent, la loi active,
+la geometrie, les detections et G1/G2.</div>
+<div class="en"><b>EN:</b> Restores the coherent field, active law, geometry,
+detections and G1/G2.</div>
+</div>
+
+<div class="step"><span class="n">4</span> <b>ANALYSE PARAMETRIQUE / PARAMETRIC ANALYSIS</b>
+<div class="fr"><b>FR :</b> Utiliser Scanner, Sectorial 40–70 deg et
+Skew -10…+10 deg. La vitesse d'animation est reglable de 0.5x a 3x.</div>
+<div class="en"><b>EN:</b> Use Scanner, Sectorial 40–70 deg and Skew
+-10…+10 deg. Animation speed can be adjusted from 0.5x to 3x.</div>
+</div>
+
+<div class="step"><span class="n">5</span> <b>G1/G2 — CONDITIONS DU TIR / FIRING CONDITIONS</b>
+<div class="fr"><b>FR :</b> G1/G2 stables: geometrie locale credible.
+Derive commune d'amplitude: couplage/gain/transmission. Derive differentielle
+ou ToF: position/orientation/chemin. Une variation d'indication avec G1/G2
+stables est plus specifique de l'indication.</div>
+<div class="en"><b>EN:</b> Stable G1/G2: credible local geometry. Common
+amplitude drift: coupling/gain/transmission. Differential or ToF drift:
+position/orientation/path. An indication change with stable G1/G2 is more
+indication-specific.</div>
+</div>
+
+<div class="step"><span class="n">6</span> <b>CANEVAS EDM / EDM ANALYSIS CANVAS</b>
+<div class="fr"><b>FR :</b> Pour chaque EDM: loi responsable, amplitude/ToF,
+identification G1/G2, Kirchhoff/GTD/Born, TFM 3D, superposition EDM nominale
+vs TFM, coupes XY/XZ/YZ, vue locale, A-scan, S-scan et sizing -6/-12 dB.</div>
+<div class="en"><b>EN:</b> For each EDM: responsible law, amplitude/ToF,
+G1/G2 identification, Kirchhoff/GTD/Born, 3D TFM, nominal EDM vs TFM overlay,
+XY/XZ/YZ slices, local view, A-scan, S-scan and -6/-12 dB sizing.</div>
+</div>
+
+<div class="step"><span class="n">7</span> <b>VUE VOLUMIQUE / VOLUMETRIC VIEW</b>
+<div class="fr"><b>FR :</b> Les enveloppes -6 dB et -12 dB sont des volumes de
+REPONSE TFM. Elles sont superposees au centre, a l'axe et a la longueur nominale
+connus de l'EDM. Elles ne representent pas directement le volume physique du defaut.
+Le statut local G1/G2 accompagne cette etude.</div>
+<div class="en"><b>EN:</b> The -6 dB and -12 dB envelopes are TFM RESPONSE
+volumes. They are overlaid with the known nominal EDM centre, axis and length.
+They do not directly represent physical flaw volume. Local G1/G2 status
+accompanies the study.</div>
+</div>
+
+<div class="step"><span class="n">8</span> <b>METROLOGIE / METROLOGY</b>
+<div class="fr"><b>FR :</b> Voxel = <b>0.50 mm</b>;
+lambda S = <b>0.646 mm</b>;
+lambda/2 = <b>0.323 mm</b>.
+Le voxel est un pas numerique. Lambda/2 est un repere physique de
+resolution/diffraction. La TFM reconstruit une amplitude; la PSF et sa largeur
+zero-a-zero devront etre qualifiees pour relier rigoureusement largeur d'image
+et resolution.</div>
+<div class="en"><b>EN:</b> Voxel = <b>0.50 mm</b>;
+steel shear lambda = <b>0.646 mm</b>;
+lambda/2 = <b>0.323 mm</b>.
+Voxel is numerical sampling. Lambda/2 is a physical resolution/diffraction
+reference. TFM reconstructs amplitude; PSF and its zero-to-zero width must be
+qualified to rigorously relate image width to resolution.</div>
+</div>
+
+<div class="step"><span class="n">9</span> <b>EXPORTS / EXPORTS</b>
+<div class="fr"><b>FR :</b> CSV detections/G1-G2/ML, RF-FMC-TFM NPZ,
+TFM individuel par EDM, parametres Twin, lois device-neutral et manifeste JSON.</div>
+<div class="en"><b>EN:</b> Detection/G1-G2/ML CSV files, RF-FMC-TFM NPZ,
+per-EDM TFM files, Twin settings, device-neutral laws and JSON exchange manifest.</div>
+</div>
+
+<div class="note">
+<b>STATUT / STATUS:</b><br>
+<div class="fr"><b>FR :</b> Demonstrateur d'ingenierie Digital Twin en validation
+progressive. La decision C/NC qualifiee reste dependante de l'identification
+physique G1/G2 et de la qualification materielle.</div>
+<div class="en"><b>EN:</b> Engineering Digital Twin demonstrator under progressive
+validation. Final qualified C/NC remains dependent on physical G1/G2 identity
+and hardware qualification.</div>
+</div>
+</body></html>

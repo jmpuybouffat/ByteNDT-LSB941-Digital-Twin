@@ -1,0 +1,89 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>BYTE NDT LSB941 REPORT PA1_C1</title>
+<style>
+body{font-family:Arial,sans-serif;background:#101114;color:#eee;margin:22px}
+.card{background:#181a1f;border:1px solid #444;border-radius:9px;padding:15px;margin:12px 0}
+.pass{color:#55ff88} .warn{color:#ffcc55}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{border:1px solid #444;padding:7px;text-align:center}
+th{background:#24272e} a{color:#54c8ff}
+</style></head><body>
+<h1>BYTE NDT — LSB941 — PA1_C1</h1>
+<div class="card"><b>FR:</b> PA1 placé côté EXTRADOS → contrôle de C1 INTRADOS<br><b>EN:</b> PA1 on EXTRADOS → C1 INTRADOS inspection</div>
+
+<div class="card">
+<h2>1. Étalonnage / Calibration</h2>
+<b>EDM3</b> — EDM 3.0 mm → <b>50.0 % FSH</b><br>
+Raw reference = 0.603037<br>
+Gain factor = ×82.9137<br>
+Évaluation / Evaluation threshold = 50.0 % FSH
+</div>
+
+<div class="card">
+<h2>2. Verrou géométrique G1/G2 / Geometry gate</h2>
+Status: <b class="warn">REVIEW_PARTIAL_GEOMETRY_GATE</b><br>
+Twin gate PASS = 71 / 186 positions
+(38.2 %)<br>
+Criterion: |ΔToF G1|, |ΔToF G2| ≤ 0.80 us
+and |Δ(G1/G2)| ≤ 3.0 dB.<br>
+<b>Decision interpreted relative to the two persistent geometry-reference echoes.</b><br>
+Décision interprétée relativement aux deux échos géométriques permanents de référence.<br>
+<i>This remains a Digital-Twin engineering gate; physical G1/G2 identity must be
+confirmed experimentally before qualified C/NC.</i>
+</div>
+
+<div class="card">
+<h2>3. Scan actif / Active scan</h2>
+<a href="BYTE_NDT_LSB941_ACTIVE_SCAN_PA1_C1.html">Open active 3D scan</a><br>
+<a href="BYTE_NDT_LSB941_CIVA_SCAN_PA1_C1.html">Open CIVA-like scan results</a><br>
+<a href="BYTE_NDT_LSB941_TFM_3D_PA1_C1.html">Open 3D TFM sizing</a><br>
+<a href="BYTE_NDT_LSB941_EDM_ANALYSIS_PA1_C1.html">
+Open per-EDM analysis canvas / Ouvrir le canevas d'analyse par EDM
+</a>
+</div>
+
+<div class="card">
+<h2>4. Détections / Detections</h2>
+<table>
+<tr><th>EDM</th><th>L mm</th><th>Xscan</th><th>Theta</th><th>Skew</th>
+<th>ToF us</th><th>%FSH</th><th>Kirchhoff</th><th>GTD tips+edge</th>
+<th>GTD edge</th><th>Born</th><th>IND/G1 dB</th><th>IND/G2 dB</th>
+<th>50% evaluation</th></tr>
+<tr><td>EDM1</td><td>4.0</td><td>0.0%</td><td>46.0°</td><td>-10.0°</td><td>36.14</td><td>6.0</td><td>nan</td><td>nan</td><td>BELOW_50_FSH</td></tr><tr><td>EDM2</td><td>3.0</td><td>24.9%</td><td>44.0°</td><td>-10.0°</td><td>19.18</td><td>28.9</td><td>344.04</td><td>344.04</td><td>BELOW_50_FSH</td></tr><tr><td>EDM3</td><td>3.0</td><td>49.7%</td><td>44.0°</td><td>-10.0°</td><td>13.65</td><td>50.0</td><td>nan</td><td>nan</td><td>ABOVE_50_FSH</td></tr><tr><td>EDM4</td><td>8.0</td><td>74.1%</td><td>44.0°</td><td>-10.0°</td><td>17.98</td><td>61.1</td><td>nan</td><td>nan</td><td>ABOVE_50_FSH</td></tr><tr><td>EDM5</td><td>3.0</td><td>86.5%</td><td>44.0°</td><td>10.0°</td><td>22.64</td><td>42.2</td><td>53.22</td><td>53.22</td><td>BELOW_50_FSH</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>5. FMC / TFM 3D sizing</h2>
+Maximum XYZ / XYZ maximum = 67.37, 159.43, -51.63 mm<br>
+-6 dB L/W/D =
+2.57 /
+2.55 /
+1.67 mm<br>
+-12 dB L/W/D =
+10.11 /
+4.59 /
+3.82 mm
+</div>
+
+<div class="card">
+<h2>6. Modèle physique / Physics</h2>
+Kirchhoff face + GTD tips + distributed GTD edge + Born diffuse term,
+coherent RF summation, then 64×64 FMC and 3D TFM.<br>
+Final qualified C/NC = <b>PENDING G1/G2 hardware qualification</b>.
+</div>
+
+<div class="card">
+<h2>7. Métrologie TFM / TFM metrology</h2>
+Voxel TFM = <b>0.50 mm</b>.<br>
+À 5 MHz en onde S acier: lambda = <b>0.646 mm</b>,
+lambda/2 = <b>0.323 mm</b>.<br>
+FR: le voxel est le pas numérique de reconstruction. Lambda/2 est un repère
+physique essentiel d'échelle de résolution/diffraction, mais ni le voxel ni
+lambda/2 ne constituent à eux seuls l'incertitude de sizing qualifiée.<br>
+EN: voxel pitch is numerical reconstruction sampling. Lambda/2 is an important
+physical resolution/diffraction scale reference, but neither voxel nor lambda/2
+alone is the qualified sizing uncertainty.
+</div>
+</body></html>

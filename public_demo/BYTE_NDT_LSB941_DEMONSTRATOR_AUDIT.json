@@ -1,0 +1,212 @@
+{
+  "build_id": "LSB941_US_DEMO_B006_VOLUMETRIC_EDM_G1G2_CONTEXT_20260815",
+  "execution_order": [
+    "PA1_C1",
+    "PA2_C2"
+  ],
+  "R04D_input_status": "STOP_BEFORE_RF",
+  "coverage_input_status": "PASS_FULL_GROOVE_PATH_COVERAGE",
+  "PA1_C1": {
+    "inspection_health": {
+      "exam": "PA1_C1",
+      "status": "REVIEW_G1_G2_RF_CANDIDATES",
+      "G1": {
+        "name": "G1",
+        "track_id": 4,
+        "geometry_lock_status": "RF_ASSISTED_PHYSICAL_CANDIDATE",
+        "RF_status": "RF_PERSISTENT_CANDIDATE",
+        "RF_persistence_percent": 100.0,
+        "amplitude_CV": 9.729062313516403,
+        "DeltaToF_std_us": 0.4521675972564262,
+        "physical_ToF_median_us": 26.072162723452667,
+        "path_type": "TWO_BOUNCE",
+        "S1_face_id": 30806,
+        "S2_face_id": 28629
+      },
+      "G2": {
+        "name": "G2",
+        "track_id": 1,
+        "geometry_lock_status": "RF_ASSISTED_PHYSICAL_CANDIDATE",
+        "RF_status": "RF_PERSISTENT_CANDIDATE",
+        "RF_persistence_percent": 100.0,
+        "amplitude_CV": 9.729062313516403,
+        "DeltaToF_std_us": 0.4521675972564262,
+        "physical_ToF_median_us": 21.1621099567057,
+        "path_type": "DIRECT_ONE_BOUNCE",
+        "S1_face_id": 9295,
+        "S2_face_id": -1
+      }
+    },
+    "strongest_target": {
+      "exam": "PA1_C1",
+      "edm_id": "EDM_04",
+      "edm_name": "EDM4",
+      "target_side": "C1",
+      "edm_length_mm": 8.0,
+      "edm_x_mm": 67.37,
+      "edm_y_mm": 159.429,
+      "edm_z_mm": -51.63,
+      "best_shot_row": 24134,
+      "pa_index": 137,
+      "scan_percent": 74.05405405405405,
+      "theta_deg": 44.0,
+      "skew_deg": -10.0,
+      "delay_law_index": 24134,
+      "path_range_mm": 29.038568717523084,
+      "tof_us": 17.98053790558705,
+      "perpendicular_miss_mm": 0.7303743227597821,
+      "raw_total": 0.7364671797617195,
+      "raw_kirchhoff": 0.43526502664485955,
+      "raw_gtd": 0.21004456919649536,
+      "raw_gtd_edge": 0.14016927968459486,
+      "raw_born": 0.11465028844636121,
+      "axis_x": 0.9204268369582408,
+      "axis_y": -0.39091487283940474,
+      "axis_z": 0.0,
+      "surface_normal_x": 0.25657454407216357,
+      "surface_normal_y": 0.964928430946432,
+      "surface_normal_z": -0.05552140565059771,
+      "face_normal_x": -0.021923312062262952,
+      "face_normal_y": -0.051619434764783104,
+      "face_normal_z": -0.9984261626894524,
+      "amplitude_FSH_percent": 61.06319085545709,
+      "kirchhoff_FSH_percent": 36.08941732246653,
+      "gtd_FSH_percent": 17.415564426302947,
+      "gtd_edge_FSH_percent": 11.621948285898691,
+      "born_FSH_percent": 9.506075270453293,
+      "is_calibration_reference": false,
+      "calibration_raw_reference": 0.6030369273569521,
+      "calibration_gain_factor": 82.91366205241324,
+      "evaluation_50FSH": "ABOVE_50_FSH",
+      "final_C_NC": "PENDING_G1_G2_QUALIFICATION",
+      "calibration_reference": "EDM3 (3 mm) -> 50% FSH",
+      "A_G1_FSH_percent": 0.0,
+      "A_G2_FSH_percent": 0.0,
+      "IND_G1_dB": NaN,
+      "IND_G2_dB": NaN,
+      "G1_G2_dB": 0.0
+    },
+    "sizing": {
+      "max_xyz_mm": [
+        67.37,
+        159.429,
+        -51.63
+      ],
+      "minus6": {
+        "length_mm": 2.5658230744550203,
+        "depth_mm": 1.671536476808591,
+        "width_mm": 2.5515712468085425
+      },
+      "minus12": {
+        "length_mm": 10.112257006041204,
+        "depth_mm": 3.8156694902373474,
+        "width_mm": 4.592967756241228
+      }
+    }
+  },
+  "PA2_C2": {
+    "inspection_health": {
+      "exam": "PA2_C2",
+      "status": "REVIEW_G1_G2_RF_CANDIDATES",
+      "G1": {
+        "name": "G1",
+        "track_id": 5,
+        "geometry_lock_status": "RF_ASSISTED_PHYSICAL_CANDIDATE",
+        "RF_status": "RF_PERSISTENT_CANDIDATE",
+        "RF_persistence_percent": 100.0,
+        "amplitude_CV": 2.6208474347900146,
+        "DeltaToF_std_us": 0.34055477519551247,
+        "physical_ToF_median_us": 10.00577858909637,
+        "path_type": "DIRECT_ONE_BOUNCE",
+        "S1_face_id": 10442,
+        "S2_face_id": -1
+      },
+      "G2": {
+        "name": "G2",
+        "track_id": 8,
+        "geometry_lock_status": "RF_ASSISTED_PHYSICAL_CANDIDATE",
+        "RF_status": "RF_PERSISTENT_CANDIDATE",
+        "RF_persistence_percent": 100.0,
+        "amplitude_CV": 2.6208474347900146,
+        "DeltaToF_std_us": 0.34055477519551247,
+        "physical_ToF_median_us": 52.14940171933412,
+        "path_type": "DIRECT_ONE_BOUNCE",
+        "S1_face_id": 17011,
+        "S2_face_id": 9425
+      }
+    },
+    "strongest_target": {
+      "exam": "PA2_C2",
+      "edm_id": "EDM_07",
+      "edm_name": "EDM7",
+      "target_side": "C2",
+      "edm_length_mm": 6.0,
+      "edm_x_mm": 61.687000000000005,
+      "edm_y_mm": 192.4055,
+      "edm_z_mm": -51.36,
+      "best_shot_row": 25563,
+      "pa_index": 145,
+      "scan_percent": 73.23232323232324,
+      "theta_deg": 46.0,
+      "skew_deg": 10.0,
+      "delay_law_index": 58299,
+      "path_range_mm": 62.98642471391462,
+      "tof_us": 39.00088217579853,
+      "perpendicular_miss_mm": 0.11580152491320682,
+      "raw_total": 0.7109357468201871,
+      "raw_kirchhoff": 0.5806009043591395,
+      "raw_gtd": 0.15279174830501974,
+      "raw_gtd_edge": 0.06519201787731978,
+      "raw_born": 0.06042723304551703,
+      "axis_x": 0.9530227563888274,
+      "axis_y": -0.30289870551892734,
+      "axis_z": 0.0,
+      "surface_normal_x": 0.32239540829142044,
+      "surface_normal_y": 0.9083786186298143,
+      "surface_normal_z": -0.2662883510948216,
+      "face_normal_x": -0.08069999354730178,
+      "face_normal_y": -0.25390973579517095,
+      "face_normal_z": -0.963855464844129,
+      "amplitude_FSH_percent": 70.77248561817868,
+      "kirchhoff_FSH_percent": 57.79786617489012,
+      "gtd_FSH_percent": 15.210167526191887,
+      "gtd_edge_FSH_percent": 6.489758277423633,
+      "born_FSH_percent": 6.015431775358228,
+      "is_calibration_reference": false,
+      "calibration_raw_reference": 0.5022684597060242,
+      "calibration_gain_factor": 99.548357126117,
+      "evaluation_50FSH": "ABOVE_50_FSH",
+      "final_C_NC": "PENDING_G1_G2_QUALIFICATION",
+      "calibration_reference": "EDM10 (3 mm) -> 50% FSH",
+      "A_G1_FSH_percent": 69.78694915771484,
+      "A_G2_FSH_percent": 69.78694915771484,
+      "IND_G1_dB": 0.12180471878208408,
+      "IND_G2_dB": 0.12180471878208408,
+      "G1_G2_dB": 0.0
+    },
+    "sizing": {
+      "max_xyz_mm": [
+        60.187000000000005,
+        193.4055,
+        -51.86
+      ],
+      "minus6": {
+        "length_mm": 7.797794723786112,
+        "depth_mm": 9.450052946161033,
+        "width_mm": 5.169097858349215
+      },
+      "minus12": {
+        "length_mm": 10.265311007769576,
+        "depth_mm": 12.807759010354992,
+        "width_mm": 6.955771936124875
+      }
+    }
+  },
+  "physics": {
+    "EDM": "coherent Kirchhoff-like planar face + GTD-like tips + distributed GTD edge + weak Born-like diffuse term",
+    "geometry_echoes": "R04D closed physical specular candidates; no artificial G2",
+    "FMC_TFM": "64x64 steel-side equivalent coherent FMC + 3D delay-and-sum TFM"
+  },
+  "final_C_NC": "PENDING until G1/G2 geometry-reference status is qualified",
+  "scientific_boundary": "Physics-based Digital Twin demonstrator. Not yet hardware-qualified; wedge/vendor conversion and experimental G1/G2 validation remain gates."
+}

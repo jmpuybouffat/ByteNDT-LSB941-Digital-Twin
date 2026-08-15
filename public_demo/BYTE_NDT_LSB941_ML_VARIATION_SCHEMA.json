@@ -1,0 +1,63 @@
+{
+  "build_id": "LSB941_US_DEMO_B006_VOLUMETRIC_EDM_G1G2_CONTEXT_20260815",
+  "purpose": "Baseline feature schema for future machine-learning and parameter-variation studies. No ML model is trained here.",
+  "separate_exams": [
+    "PA1_C1",
+    "PA2_C2"
+  ],
+  "analysis_variables": {
+    "scanner_position_percent": [
+      0.0,
+      100.0
+    ],
+    "theta_steel_shear_deg": [
+      40.0,
+      70.0,
+      2.0
+    ],
+    "skew_deg": [
+      -10.0,
+      10.0,
+      2.0
+    ],
+    "wedge_material": "Rexolite 1422",
+    "wedge_velocity_mm_us": 2.3622,
+    "steel_shear_velocity_mm_us": 3.23,
+    "frequency_MHz": 5.0
+  },
+  "features": [
+    "exam",
+    "edm_id",
+    "edm_name",
+    "target_side",
+    "edm_length_mm",
+    "scan_percent",
+    "theta_deg",
+    "skew_deg",
+    "path_range_mm",
+    "tof_us",
+    "perpendicular_miss_mm",
+    "amplitude_FSH_percent",
+    "kirchhoff_FSH_percent",
+    "gtd_FSH_percent",
+    "gtd_edge_FSH_percent",
+    "born_FSH_percent",
+    "A_G1_FSH_percent",
+    "A_G2_FSH_percent",
+    "IND_G1_dB",
+    "IND_G2_dB",
+    "G1_G2_dB",
+    "evaluation_50FSH",
+    "final_C_NC"
+  ],
+  "future_variations": [
+    "probe position/orientation",
+    "theta",
+    "skew",
+    "gain/calibration",
+    "G1/G2 geometry-reference stability",
+    "indication geometry/orientation",
+    "coupling common-mode and differential trends"
+  ],
+  "scientific_boundary": "Digital-Twin baseline. Hardware-qualified labels and vendor-specific device laws require physical validation."
+}
